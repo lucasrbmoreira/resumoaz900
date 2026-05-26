@@ -1,1 +1,3 @@
 # resumoaz900
+
+A microfost AZURE é uma das maiores provedoras de serviçõs computacionais em nuvem. A computação em nuvem é um ambiente virtual com inúmeros serviçõs e recursos computacionais, gerenciados pelo provedor, a serem dispostos/alugados por algum contratante com a finalidade de gerenciar, manusearm, analisar e armmazenar seus dados e informaçãoes essenciais. A microsoft AZURE te trás uma ampla variedade de serviços para uso. Com alta confiabilidade, escalabilidade, elasticidade, gerenciabilidade e governaça, permitindo o usuário ter uma visão sistemática do seu ambiente em cloud e os gastos necessários.
